@@ -23,3 +23,4 @@ npm run build
 Do not apply or commit this repair before the actual platform demo; that would bypass the automatic-repair scenario.
 
 In the manual branch, after recording the failure, correct `return sum + ;` to `return sum + task.hours;`, commit and push to the same branch, then start a fresh normal pipeline run. No automatic repair strategy or fix layer should be used for that case. Do not modify the tests to hide the failure.
+# devops-video-demo
